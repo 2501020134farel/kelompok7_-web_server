@@ -6,7 +6,7 @@ Repositori dokumentasi, konfigurasi, dan hasil pengujian Final Project mata kuli
 
 ---
 
-## 👥 Anggota Kelompok 7
+## Anggota Kelompok 7
 
 | No | Nama Lengkap | NIM |
 | :--- | :--- | :--- |
